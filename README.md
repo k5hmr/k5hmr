@@ -13,7 +13,7 @@
     <img src="./assets/buttonlogos/discordlogo.svg" height="35" alt="discord logo"/>
   </a>
   <img width="12" />
-  <a align="center" href="https://app.hackthebox.com/profile/843711" target="_blank">
+  <a align="center" href="https://profile.hackthebox.com/profile/019c581b-6062-707a-8cb3-a761be66158f" target="_blank">
     <img src="./assets/buttonlogos/htblogo.svg" height="35" alt="hackthebox logo"/>
   </a>
   <img width="12" />
