@@ -24,10 +24,10 @@
 
 ### About me
 
-- I spend my days on red team operations and inside malware binaries :computer:
-- OSCP+, CPTS, Hack The Box **Omniscient** :skull:
+- I spend my days on red team operations and inside malware binaries :space_invader:
+- Masters in Cybersecurity with OSCP+, CPTS and Hack The Box **Omniscient** :computer:
 - Arch and BlackArch daily driver :alien:
-- Love playing CTFs in my free time :mount_fuji:
+- Love playing CTFs in my free time :triangular_flag_on_post:
 
 ### Technologies in my environment:
 
